@@ -89,7 +89,7 @@ seaborn >= 0.11.0        # Zaawansowane wizualizacje
 
 ### 1. Sklonuj repozytorium
 ```bash
-git clone https://github.com/twoj-username/credit-scoring.git
+git clone https://github.com/ZwiercanM/credit-scoring.git
 cd credit-scoring
 ```
 
