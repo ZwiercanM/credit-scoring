@@ -309,7 +309,7 @@ Dlatego **próg 0.42** jest optymalny (kompromis między FP i FN).
 
 **[Mateusz Zwiercan]**
 - GitHub: [ZwiercanM](https://github.com/ZwiercanM)
-- LinkedIn: [Twój Profil](https://www.linkedin.com/in/mateusz-zwiercan-5020431b7)
+- LinkedIn: [Mateusz Zwiercan](https://www.linkedin.com/in/mateusz-zwiercan-5020431b7)
 - Email: mzwiercanlearning@gmail.com
 
 ---
